@@ -1,14 +1,14 @@
 {
   "insights": [
+    "On AMD, a BUY call was wrong (stock went down -6.9%). bullish_engulfing might be a false signal when RSI is 45.",
+    "On NVDA, a BUY call was wrong (stock went down -5.5%). tweezer_bottom might be a false signal when RSI is 34.",
+    "On NTAP, a BUY call was wrong (stock went down -4.5%). bullish_engulfing might be a false signal when RSI is 51.",
+    "On TSLA, a BUY call was wrong (stock went down -13.8%). three_white_soldiers might be a false signal when RSI is 63.",
+    "On TSM, a HOLD call missed a -5.0% move. Be more decisive with patterns like hammer, even with neutral RSI (41).",
+    "On GOOGL, a HOLD call missed a -3.7% move. Be more decisive with patterns like hammer, even with neutral RSI (44).",
+    "On MSFT, a HOLD call missed a -3.6% move. Be more decisive with patterns like swing_highs_lows, even with neutral RSI (36).",
+    "On AAPL, a HOLD call missed a -3.1% move. Be more decisive with patterns like hammer, even with neutral RSI (53).",
     "On TSLA, a HOLD call missed a -5.2% move. Be more decisive with patterns like hammer, even with neutral RSI (43).",
-    "On NTAP, a HOLD call missed a 4.8% move. Be more decisive with patterns like spinning_top, even with neutral RSI (46).",
-    "On TSLA, a HOLD call missed a -4.3% move. Be more decisive with patterns like swing_highs_lows, even with neutral RSI (42).",
-    "On MSFT, a HOLD call missed a -4.0% move. Be more decisive with patterns like morning_star, even with neutral RSI (42).",
-    "On NVDA, a HOLD call missed a -12.7% move. Be more decisive with patterns like swing_highs_lows, even with neutral RSI (39).",
-    "On AMD, a HOLD call missed a -11.2% move. Be more decisive with patterns like swing_highs_lows, even with neutral RSI (50).",
-    "On TSLA, a HOLD call missed a -10.4% move. Be more decisive with patterns like cup_and_handle, even with neutral RSI (57).",
-    "On TSM, a HOLD call missed a -9.2% move. Be more decisive with patterns like swing_highs_lows, even with neutral RSI (49).",
-    "On NVDA, a HOLD call missed a -5.7% move. Be more decisive with patterns like spinning_top, even with neutral RSI (35).",
-    "On AMD, a HOLD call missed a -5.0% move. Be more decisive with patterns like swing_highs_lows, even with neutral RSI (46)."
+    "On NTAP, a HOLD call missed a 4.8% move. Be more decisive with patterns like spinning_top, even with neutral RSI (46)."
   ]
 }
