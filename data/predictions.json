@@ -42853,5 +42853,155 @@
     "price_at_prediction": 172.75,
     "outcome": null,
     "was_correct": null
+  },
+  "6ed34f35": {
+    "id": "6ed34f35",
+    "timestamp": "2026-12-12T08:59:31.599742",
+    "ticker": "AAPL",
+    "action": "SELL",
+    "confidence": 100,
+    "reasoning": "cohere: Bearish candlestick patterns (three black crows, double top) combined with negative weekly change (-3.09%) and low RSI (40.65) suggest a downward trend, reinforced by a weak macro score (-21/30).",
+    "candle_pattern": "three_black_crows",
+    "indicators": {
+      "rsi": 40.649440706418325
+    },
+    "price_at_prediction": 338.6499938964844,
+    "outcome": null,
+    "was_correct": null
+  },
+  "f5c4d291": {
+    "id": "f5c4d291",
+    "timestamp": "2026-12-12T08:59:32.749444",
+    "ticker": "MSFT",
+    "action": "BUY",
+    "confidence": 95,
+    "reasoning": "cohere: Oversold RSI (31.88) and below-average volume suggest a potential rebound, despite recent downtrend and weak macro conditions.",
+    "candle_pattern": "swing_highs_lows",
+    "indicators": {
+      "rsi": 31.879160984611644
+    },
+    "price_at_prediction": 439.9100036621094,
+    "outcome": null,
+    "was_correct": null
+  },
+  "f7e965c5": {
+    "id": "f7e965c5",
+    "timestamp": "2026-12-12T08:59:33.723761",
+    "ticker": "NVDA",
+    "action": "HOLD",
+    "confidence": 100,
+    "reasoning": "cohere: Mixed signals with RSI indicating oversold conditions, but downtrend pattern and negative macro score suggest caution.",
+    "candle_pattern": "swing_highs_lows",
+    "indicators": {
+      "rsi": 32.644660491552614
+    },
+    "price_at_prediction": 127.52999877929688,
+    "outcome": null,
+    "was_correct": null
+  },
+  "0c26b76c": {
+    "id": "0c26b76c",
+    "timestamp": "2026-12-12T08:59:35.140662",
+    "ticker": "TSLA",
+    "action": "BUY",
+    "confidence": 100,
+    "reasoning": "cohere: Bullish candlestick patterns (piercing line and cup-and-handle) with RSI indicating oversold conditions and moderate volume support a potential short-term rebound despite weak macro context.",
+    "candle_pattern": "piercing_line",
+    "indicators": {
+      "rsi": 38.60817983612256
+    },
+    "price_at_prediction": 349.1700134277344,
+    "outcome": null,
+    "was_correct": null
+  },
+  "855d9814": {
+    "id": "855d9814",
+    "timestamp": "2026-12-12T08:59:36.568564",
+    "ticker": "GOOGL",
+    "action": "SELL",
+    "confidence": 100,
+    "reasoning": "cohere: Bearish double-top pattern with 100% historical success, negative weekly change (-6.57%), and weak RSI (37.18) suggest a downward trend despite the cup_and_handle pattern.",
+    "candle_pattern": "cup_and_handle",
+    "indicators": {
+      "rsi": 37.18400017643929
+    },
+    "price_at_prediction": 268.8500061035156,
+    "outcome": null,
+    "was_correct": null
+  },
+  "5dc33a04": {
+    "id": "5dc33a04",
+    "timestamp": "2026-12-12T08:59:38.164775",
+    "ticker": "TSM",
+    "action": "HOLD",
+    "confidence": 90,
+    "reasoning": "cohere: Mixed signals with conflicting candlestick patterns (bullish piercing line vs. bearish double top) and a neutral RSI, alongside weak macro conditions, suggest caution until clearer direction emerges.",
+    "candle_pattern": "piercing_line",
+    "indicators": {
+      "rsi": 39.55657249160194
+    },
+    "price_at_prediction": 330.9700012207031,
+    "outcome": null,
+    "was_correct": null
+  },
+  "1e78854f": {
+    "id": "1e78854f",
+    "timestamp": "2026-12-12T08:59:39.545988",
+    "ticker": "AMD",
+    "action": "HOLD",
+    "confidence": 100,
+    "reasoning": "cohere: Mixed signals with a slightly bearish weekly trend, low RSI, and average volume, balanced by a bullish tweezer bottom pattern and no Bollinger Squeeze, suggesting uncertainty in short-term direction.",
+    "candle_pattern": "tweezer_bottom",
+    "indicators": {
+      "rsi": 43.221478590070404
+    },
+    "price_at_prediction": 420.2799987792969,
+    "outcome": null,
+    "was_correct": null
+  },
+  "64e990dc": {
+    "id": "64e990dc",
+    "timestamp": "2026-12-12T08:59:40.768522",
+    "ticker": "TD.TO",
+    "action": "SELL",
+    "confidence": 100,
+    "reasoning": "cohere: Bearish candlestick patterns (three_black_crows, bearish_marubozu) with below-average RSI (31.50) and negative macro score (-21/30) indicate a strong downward trend.",
+    "candle_pattern": "three_black_crows",
+    "indicators": {
+      "rsi": 31.504410787685785
+    },
+    "price_at_prediction": 156.1199951171875,
+    "outcome": null,
+    "was_correct": null
+  },
+  "2bd7119f": {
+    "id": "2bd7119f",
+    "timestamp": "2026-12-12T08:59:44.643223",
+    "ticker": "AMZN",
+    "action": "BUY",
+    "confidence": 100,
+    "reasoning": "cohere: Bullish candlestick patterns (inverted hammer, cup and handle, bullish harami) combined with neutral RSI and moderate volume suggest a potential short-term upside, despite weak macro conditions.",
+    "candle_pattern": "inverted_hammer",
+    "indicators": {
+      "rsi": 46.6826080179153
+    },
+    "price_at_prediction": 252.38999938964844,
+    "outcome": null,
+    "was_correct": null
+  },
+  "be0771c9": {
+    "id": "be0771c9",
+    "timestamp": "2026-12-12T08:59:47.046142",
+    "ticker": "NTAP",
+    "action": "SELL",
+    "confidence": 100,
+    "reasoning": "cohere: Bearish technical indicators (RSI below 50, bearish marubozu and double top patterns), negative weekly/daily changes, and weak market context (-21/30 macro score) suggest a downward trend.",
+    "candle_pattern": "bearish_marubozu",
+    "indicators": {
+      "rsi": 41.527152418921105
+    },
+    "price_at_prediction": 164.1300048828125,
+    "outcome": null,
+    "was_correct": null
   }
 }
