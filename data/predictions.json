@@ -43153,5 +43153,155 @@
     "price_at_prediction": 164.91000366210938,
     "outcome": null,
     "was_correct": null
+  },
+  "5ba30486": {
+    "id": "5ba30486",
+    "timestamp": "2026-12-16T08:12:43.179905",
+    "ticker": "AAPL",
+    "action": "HOLD",
+    "confidence": 90,
+    "reasoning": "cohere: Mixed signals with RSI indicating potential oversold conditions, low volume, and indecision from doji pattern, but macro context remains negative and no clear trend direction.",
+    "candle_pattern": "doji",
+    "indicators": {
+      "rsi": 36.299918951593824
+    },
+    "price_at_prediction": 327.67999267578125,
+    "outcome": null,
+    "was_correct": null
+  },
+  "5f47b206": {
+    "id": "5f47b206",
+    "timestamp": "2026-12-16T08:12:44.651476",
+    "ticker": "MSFT",
+    "action": "BUY",
+    "confidence": 100,
+    "reasoning": "cohere: Oversold RSI (29.12) and low volume (0.9x average) suggest potential reversal, supported by doji pattern indicating indecision, though downtrend context and weak macro score temper confidence.",
+    "candle_pattern": "doji",
+    "indicators": {
+      "rsi": 29.12464330026458
+    },
+    "price_at_prediction": 422.2799987792969,
+    "outcome": null,
+    "was_correct": null
+  },
+  "c5158bde": {
+    "id": "c5158bde",
+    "timestamp": "2026-12-16T08:12:45.990053",
+    "ticker": "NVDA",
+    "action": "BUY",
+    "confidence": 100,
+    "reasoning": "cohere: Oversold RSI (31.12) and above-average volume (1.7x) suggest potential reversal from downtrend, supported by doji pattern indicating indecision and possible bullish shift.",
+    "candle_pattern": "doji",
+    "indicators": {
+      "rsi": 31.122997513670228
+    },
+    "price_at_prediction": 119.22000122070312,
+    "outcome": null,
+    "was_correct": null
+  },
+  "090b6930": {
+    "id": "090b6930",
+    "timestamp": "2026-12-16T08:12:47.067356",
+    "ticker": "TSLA",
+    "action": "HOLD",
+    "confidence": 100,
+    "reasoning": "cohere: Mixed signals with RSI indicating neutral territory, low volume, and indecision from doji pattern, while downtrend context and negative macro score suggest caution.",
+    "candle_pattern": "doji",
+    "indicators": {
+      "rsi": 43.97271456443095
+    },
+    "price_at_prediction": 366.17999267578125,
+    "outcome": null,
+    "was_correct": null
+  },
+  "44075583": {
+    "id": "44075583",
+    "timestamp": "2026-12-16T08:12:48.459958",
+    "ticker": "GOOGL",
+    "action": "HOLD",
+    "confidence": 100,
+    "reasoning": "cohere: Mixed signals with RSI indicating oversold conditions (36.10), low volume (0.9x average), and a doji pattern suggesting indecision, while the downtrend (swing_highs_lows) and negative macro score (-5/30) temper bullish potential.",
+    "candle_pattern": "doji",
+    "indicators": {
+      "rsi": 36.10239885803754
+    },
+    "price_at_prediction": 262.57000732421875,
+    "outcome": null,
+    "was_correct": null
+  },
+  "4cf71f73": {
+    "id": "4cf71f73",
+    "timestamp": "2026-12-16T08:12:49.765624",
+    "ticker": "TSM",
+    "action": "HOLD",
+    "confidence": 100,
+    "reasoning": "cohere: Mixed signals with RSI indicating potential oversold conditions, low volume, and a doji pattern suggesting indecision, while the downtrend and negative macro score limit bullish potential.",
+    "candle_pattern": "doji",
+    "indicators": {
+      "rsi": 37.71079986317267
+    },
+    "price_at_prediction": 317.4100036621094,
+    "outcome": null,
+    "was_correct": null
+  },
+  "a64fc4cf": {
+    "id": "a64fc4cf",
+    "timestamp": "2026-12-16T08:12:51.003950",
+    "ticker": "AMD",
+    "action": "HOLD",
+    "confidence": 90,
+    "reasoning": "cohere: Mixed signals with RSI below 50 indicating weakness, low volume, and indecision from doji pattern, balanced by consolidation potential from swing highs/lows and neutral Bollinger Squeeze.",
+    "candle_pattern": "doji",
+    "indicators": {
+      "rsi": 41.703060744545034
+    },
+    "price_at_prediction": 415.7900085449219,
+    "outcome": null,
+    "was_correct": null
+  },
+  "aa4c45ca": {
+    "id": "aa4c45ca",
+    "timestamp": "2026-12-16T08:12:52.284867",
+    "ticker": "TD.TO",
+    "action": "BUY",
+    "confidence": 100,
+    "reasoning": "cohere: Oversold RSI (28.22) and increased volume (1.1x average) suggest a potential reversal from the downtrend, supported by a doji pattern indicating indecision which could precede a bullish move.",
+    "candle_pattern": "doji",
+    "indicators": {
+      "rsi": 28.218003746943623
+    },
+    "price_at_prediction": 153.30999755859375,
+    "outcome": null,
+    "was_correct": null
+  },
+  "4cfdad39": {
+    "id": "4cfdad39",
+    "timestamp": "2026-12-16T08:12:53.663377",
+    "ticker": "AMZN",
+    "action": "HOLD",
+    "confidence": 100,
+    "reasoning": "cohere: Mixed signals with RSI near neutral (47.46), low volume (0.8x average), and indecision indicated by a doji pattern, alongside a bearish downtrend from swing highs/lows and a negative macro score (-5/30).",
+    "candle_pattern": "doji",
+    "indicators": {
+      "rsi": 47.45753058619334
+    },
+    "price_at_prediction": 250.8699951171875,
+    "outcome": null,
+    "was_correct": null
+  },
+  "956077fb": {
+    "id": "956077fb",
+    "timestamp": "2026-12-16T08:12:54.917802",
+    "ticker": "NTAP",
+    "action": "HOLD",
+    "confidence": 90,
+    "reasoning": "cohere: Mixed signals with RSI indicating neutral territory, low volume, and indecision patterns (doji, consolidation) suggest a lack of clear direction in the short term.",
+    "candle_pattern": "doji",
+    "indicators": {
+      "rsi": 42.09036462226779
+    },
+    "price_at_prediction": 169.69000244140625,
+    "outcome": null,
+    "was_correct": null
   }
 }
