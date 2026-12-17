@@ -43453,5 +43453,155 @@
     "price_at_prediction": 177.6199951171875,
     "outcome": null,
     "was_correct": null
+  },
+  "9b939c2b": {
+    "id": "9b939c2b",
+    "timestamp": "2026-12-17T21:35:23.986924",
+    "ticker": "AAPL",
+    "action": "BUY",
+    "confidence": 100,
+    "reasoning": "cohere: Bullish candlestick patterns (piercing line with 100% success and bullish engulfing) combined with RSI in oversold territory (35.23) and above-average volume suggest a potential short-term reversal despite weak macro conditions.",
+    "candle_pattern": "bullish_engulfing",
+    "indicators": {
+      "rsi": 35.22781103175399
+    },
+    "price_at_prediction": 328.7300109863281,
+    "outcome": null,
+    "was_correct": null
+  },
+  "9ab79bb6": {
+    "id": "9ab79bb6",
+    "timestamp": "2026-12-17T21:35:25.479865",
+    "ticker": "MSFT",
+    "action": "BUY",
+    "confidence": 95,
+    "reasoning": "cohere: Bullish morning star pattern with 15% success rate, RSI at 37.17 indicating potential oversold conditions, and above-average volume supporting a reversal, despite a weak macro score and downtrend signals.",
+    "candle_pattern": "morning_star",
+    "indicators": {
+      "rsi": 37.169157975030124
+    },
+    "price_at_prediction": 439.20001220703125,
+    "outcome": null,
+    "was_correct": null
+  },
+  "dcc82199": {
+    "id": "dcc82199",
+    "timestamp": "2026-12-17T21:35:26.676896",
+    "ticker": "NVDA",
+    "action": "BUY",
+    "confidence": 100,
+    "reasoning": "cohere: Bullish reversal signaled by morning star pattern, supported by above-average volume and positive daily/weekly changes, despite a weak macro environment.",
+    "candle_pattern": "morning_star",
+    "indicators": {
+      "rsi": 43.896872766982575
+    },
+    "price_at_prediction": 137.77000427246094,
+    "outcome": null,
+    "was_correct": null
+  },
+  "e8f9e5d3": {
+    "id": "e8f9e5d3",
+    "timestamp": "2026-12-17T21:35:28.027666",
+    "ticker": "TSLA",
+    "action": "BUY",
+    "confidence": 100,
+    "reasoning": "cohere: Bullish candlestick patterns (cup_and_handle, swing_highs_lows) and positive weekly price action (7.69% gain) suggest upward momentum, despite neutral RSI and low volume.",
+    "candle_pattern": "cup_and_handle",
+    "indicators": {
+      "rsi": 49.41375848643928
+    },
+    "price_at_prediction": 376.0299987792969,
+    "outcome": null,
+    "was_correct": null
+  },
+  "fe33d3b6": {
+    "id": "fe33d3b6",
+    "timestamp": "2026-12-17T21:35:29.347069",
+    "ticker": "GOOGL",
+    "action": "BUY",
+    "confidence": 100,
+    "reasoning": "cohere: Bullish candlestick patterns (three_inside_up, cup_and_handle) and above-average volume support a potential upward move despite a negative macro score.",
+    "candle_pattern": "three_inside_up",
+    "indicators": {
+      "rsi": 47.79412613330972
+    },
+    "price_at_prediction": 279.9200134277344,
+    "outcome": null,
+    "was_correct": null
+  },
+  "fb9b75a4": {
+    "id": "fb9b75a4",
+    "timestamp": "2026-12-17T21:35:30.527820",
+    "ticker": "TSM",
+    "action": "HOLD",
+    "confidence": 95,
+    "reasoning": "cohere: Mixed signals with RSI near neutral, above-average volume, and a recent uptrend, but a bearish candlestick pattern and poor macro score temper optimism.",
+    "candle_pattern": "swing_highs_lows",
+    "indicators": {
+      "rsi": 50.21394815196807
+    },
+    "price_at_prediction": 357.07000732421875,
+    "outcome": null,
+    "was_correct": null
+  },
+  "05536d66": {
+    "id": "05536d66",
+    "timestamp": "2026-12-17T21:35:31.883324",
+    "ticker": "AMD",
+    "action": "BUY",
+    "confidence": 90,
+    "reasoning": "cohere: Bullish candlestick pattern (three white soldiers) with strong weekly gains (20.68%), RSI below overbought territory (56.93), and volume confirming momentum, despite a neutral macro score.",
+    "candle_pattern": "three_white_soldiers",
+    "indicators": {
+      "rsi": 56.929858010424766
+    },
+    "price_at_prediction": 507.17999267578125,
+    "outcome": null,
+    "was_correct": null
+  },
+  "89df402c": {
+    "id": "89df402c",
+    "timestamp": "2026-12-17T21:35:32.936449",
+    "ticker": "TD.TO",
+    "action": "HOLD",
+    "confidence": 100,
+    "reasoning": "cohere: Mixed signals with low RSI indicating potential oversold conditions, but weak volume and bearish candlestick patterns suggest caution.",
+    "candle_pattern": "doji",
+    "indicators": {
+      "rsi": 31.636986796833668
+    },
+    "price_at_prediction": 154.41000366210938,
+    "outcome": null,
+    "was_correct": null
+  },
+  "84fa5ca0": {
+    "id": "84fa5ca0",
+    "timestamp": "2026-12-17T21:35:34.290125",
+    "ticker": "AMZN",
+    "action": "BUY",
+    "confidence": 100,
+    "reasoning": "cohere: Bullish candlestick patterns (morning star and double bottom), positive daily and weekly changes, and RSI indicating neutral-to-bullish momentum support a short-term upward trend.",
+    "candle_pattern": "morning_star",
+    "indicators": {
+      "rsi": 53.31526606435592
+    },
+    "price_at_prediction": 259.42999267578125,
+    "outcome": null,
+    "was_correct": null
+  },
+  "976cc814": {
+    "id": "976cc814",
+    "timestamp": "2026-12-17T21:35:36.140283",
+    "ticker": "NTAP",
+    "action": "BUY",
+    "confidence": 90,
+    "reasoning": "cohere: Bullish candlestick pattern (three white soldiers) with strong weekly gains (16.21%), above-average volume, and RSI indicating upward momentum without overbought conditions.",
+    "candle_pattern": "three_white_soldiers",
+    "indicators": {
+      "rsi": 58.02105679973564
+    },
+    "price_at_prediction": 190.74000549316406,
+    "outcome": null,
+    "was_correct": null
   }
 }
