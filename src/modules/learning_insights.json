@@ -1,5 +1,6 @@
 {
   "insights": [
+    "On AMD, a HOLD call missed a 11.2% move. Be more decisive with patterns like inverted_hammer, even with neutral RSI (42).",
     "On NVDA, a HOLD call missed a -3.8% move. Be more decisive with patterns like swing_highs_lows, even with neutral RSI (33).",
     "On NTAP, a HOLD call missed a -5.0% move. Be more decisive with patterns like swing_highs_lows, even with neutral RSI (46).",
     "On TSM, a HOLD call missed a -5.0% move. Be more decisive with patterns like hammer, even with neutral RSI (41).",
@@ -8,7 +9,6 @@
     "On AAPL, a HOLD call missed a -3.1% move. Be more decisive with patterns like hammer, even with neutral RSI (53).",
     "On TSLA, a HOLD call missed a -5.2% move. Be more decisive with patterns like hammer, even with neutral RSI (43).",
     "On NTAP, a HOLD call missed a 4.8% move. Be more decisive with patterns like spinning_top, even with neutral RSI (46).",
-    "On TSLA, a HOLD call missed a -4.3% move. Be more decisive with patterns like swing_highs_lows, even with neutral RSI (42).",
-    "On MSFT, a HOLD call missed a -4.0% move. Be more decisive with patterns like morning_star, even with neutral RSI (42)."
+    "On NTAP, a SELL call was wrong (stock went up 7.7%). Re-evaluate bearish signals like doji when RSI is around 42."
   ]
 }
