@@ -8,7 +8,6 @@
     "On GOOGL, a HOLD call missed a 6.2% move. Be more decisive with patterns like cup_and_handle, even with neutral RSI (37).",
     "On AMD, a BUY call was wrong (stock went down -7.3%). three_white_soldiers might be a false signal when RSI is 58.",
     "On NVDA, a BUY call was wrong (stock went down -4.5%). three_white_soldiers might be a false signal when RSI is 46.",
-    "On AMZN, a SELL call was wrong (stock went up 5.6%). Re-evaluate bearish signals like spinning_top when RSI is around 45.",
-    "On AAPL, a SELL call was wrong (stock went up 3.4%). Re-evaluate bearish signals like three_black_crows when RSI is around 32."
+    "On AMZN, a SELL call was wrong (stock went up 5.6%). Re-evaluate bearish signals like spinning_top when RSI is around 45."
   ]
 }
