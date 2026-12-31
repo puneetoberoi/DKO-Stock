@@ -1,9 +1,7 @@
 {
   "insights": [
+    "On NVDA, a HOLD call missed a -3.7% move. Be more decisive with patterns like doji, even with neutral RSI (47).",
     "On GOOGL, a BUY call was wrong (stock went down -2.5%). swing_highs_lows might be a false signal when RSI is 56.",
-    "On NTAP, a BUY call was wrong (stock went down -2.2%). three_white_soldiers might be a false signal when RSI is 65.",
-    "On AMD, a BUY call was wrong (stock went down -7.3%). three_white_soldiers might be a false signal when RSI is 58.",
-    "On NVDA, a BUY call was wrong (stock went down -4.5%). three_white_soldiers might be a false signal when RSI is 46.",
-    "On NVDA, a HOLD call missed a 4.4% move. Be more decisive with patterns like doji, even with neutral RSI (43)."
+    "On NTAP, a BUY call was wrong (stock went down -2.2%). three_white_soldiers might be a false signal when RSI is 65."
   ]
 }
